@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/auth/[...nextauth]/route": "/api/auth/[...nextauth]",
+  "/favicon.ico/route": "/favicon.ico",
+  "/api/contact/route": "/api/contact",
+  "/about/page": "/about",
+  "/booked/page": "/booked",
+  "/debug/page": "/debug",
+  "/contact/page": "/contact",
+  "/home/page": "/home",
+  "/merchants/[id]/page": "/merchants/[id]",
+  "/services/page": "/services",
+  "/services/[id]/page": "/services/[id]",
+  "/setting/page": "/setting",
+  "/page": "/",
+  "/blog/page": "/blog"
+}
